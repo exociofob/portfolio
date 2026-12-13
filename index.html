@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rachuk Danil — розробник</title>
+<meta name="description" content="Портфоліо розробника: проєкти, послуги, стек, контакти. Developer portfolio.">
+<meta property="og:title" content="Rachuk Danil — Developer">
+<meta name="theme-color" content="#0B1021">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500&family=Ubuntu+Sans:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top">DR.dev</a>
+    <nav id="menu" aria-label="Menu">
+      <a href="#projects"><span data-i18n="nav.work"></span></a>
+      <a href="#services"><span data-i18n="nav.services"></span></a>
+      <a href="#stack"><span data-i18n="nav.stack"></span></a>
+      <a href="#contact"><span data-i18n="nav.contact"></span></a>
+      <a class="pill solid nav-cta" href="#contact"><span data-i18n="header.cta"></span></a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language / Змінити мову">
+      <span id="bu" aria-pressed="true">UA</span>
+      <span id="be" aria-pressed="false">EN</span>
+    </button>
+    <a class="pill hide-m" href="#contact"><span data-i18n="header.cta"></span></a>
+    <button class="burger" id="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Меню / Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <div class="hero-text">
+      <h1>
+        <span class="l2"><span data-i18n="hero.name">Рачук Даніл</span></span>
+      </h1>
+      <div class="lead">
+        <p><span data-i18n="about.p1">Роблю сайти й вебзастосунки повністю: малюю інтерфейс, пишу клієнтську та серверну частину, публікую готовий проєкт. Обираю прості рішення, які легко підтримувати.</span></p>
+      </div>
+      <div class="actions">
+        <a class="pill solid" href="https://github.com/exociofob" target="_blank" rel="noopener">GitHub</a>
+        <a class="pill" href="https://t.me/zhaywv" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="projects" class="wrap sec">
+    <h2><span data-i18n="work.title"></span></h2>
+    <div class="works">
+      <article class="work">
+        <a class="thumb" href="https://github.com/exociofob/tech-store" target="_blank" rel="noopener">
+          <img src="img/techstore.jpg" width="1200" height="750" loading="lazy" alt="TechStore: головна сторінка інтернет-магазину">
+        </a>
+        <h3>TechStore</h3>
+        <p class="kind"><span data-i18n="work.techstore.kind"></span></p>
+        <p class="tech">Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL</p>
+        <p class="work-links">
+          <a href="https://github.com/exociofob/tech-store" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://tech-store-sage.vercel.app/" target="_blank" rel="noopener"><span data-i18n="work.live"></span> ↗</a>
+        </p>
+      </article>
+      <article class="work">
+        <div class="thumb thumb-empty">
+          <img src="img/logist.jpg" width="1200" height="750" loading="lazy" alt="Vectra Logistics: головна сторінка сайту" onerror="this.remove()">
+          <span>Vectra</span>
+        </div>
+        <h3>Vectra Logistics</h3>
+        <p class="kind"><span data-i18n="work.logist.kind"></span></p>
+        <p class="tech">HTML, CSS, JavaScript, Python, Django</p>
+        <p class="work-links">
+          <!-- TODO: репозиторій і адреса сайту на Vercel -->
+          <a href="https://github.com/exociofob/LOGIST" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://LOGIST.vercel.app" target="_blank" rel="noopener"><span data-i18n="work.live"></span> ↗</a>
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section id="services" class="wrap sec">
+    <h2><span data-i18n="services.title"></span></h2>
+    <div class="plans">
+      <div class="card plan">
+        <h3><span data-i18n="services.landing.title"></span></h3>
+        <p class="price"><span data-i18n="services.landing.price"></span></p>
+        <p><span data-i18n="services.landing.text"></span></p>
+      </div>
+      <div class="card plan">
+        <h3><span data-i18n="services.webapp.title"></span></h3>
+        <p class="price"><span data-i18n="services.webapp.price"></span></p>
+        <p><span data-i18n="services.webapp.text"></span></p>
+      </div>
+      <div class="card plan">
+        <h3><span data-i18n="services.support.title"></span></h3>
+        <p class="price"><span data-i18n="services.support.price"></span></p>
+        <p><span data-i18n="services.support.text"></span></p>
+      </div>
+    </div>
+
+    <h3 class="sub"><span data-i18n="process.title"></span></h3>
+    <ol class="steps">
+      <li><b>01</b><h4><span data-i18n="process.brief.title"></span></h4><p><span data-i18n="process.brief.text"></span></p></li>
+      <li><b>02</b><h4><span data-i18n="process.estimate.title"></span></h4><p><span data-i18n="process.estimate.text"></span></p></li>
+      <li><b>03</b><h4><span data-i18n="process.build.title"></span></h4><p><span data-i18n="process.build.text"></span></p></li>
+      <li><b>04</b><h4><span data-i18n="process.launch.title"></span></h4><p><span data-i18n="process.launch.text"></span></p></li>
+      <li><b>05</b><h4><span data-i18n="process.support.title"></span></h4><p><span data-i18n="process.support.text"></span></p></li>
+    </ol>
+  </section>
+
+  <section id="stack" class="wrap sec">
+    <h2><span data-i18n="stack.title"></span></h2>
+    <div class="stack">
+      <div><h3>Frontend</h3><p class="chips"><span>TypeScript</span><span>React</span><span>Next.js</span><span>Vue</span><span>Tailwind</span></p></div>
+      <div><h3>Backend</h3><p class="chips"><span>Node.js</span><span>Python</span><span>REST</span><span>GraphQL</span></p></div>
+      <div><h3><span data-i18n="stack.db"></span></h3><p class="chips"><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span></p></div>
+      <div><h3><span data-i18n="stack.tools"></span></h3><p class="chips"><span>Git</span><span>Docker</span><span>CI/CD</span><span>Figma</span></p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap sec">
+    <div class="cta">
+      <div class="cta-text">
+        <h2><span data-i18n="contact.title"></span></h2>
+        <p><span data-i18n="contact.text"></span></p>
+        <a class="pill solid" href="https://t.me/zhaywv"><span data-i18n="contact.btn"></span></a>
+      </div>
+      <ul class="links">
+        <li><a href="mailto:rachukdanil63@gmail.com"><small>Email</small>rachukdanil63@gmail.com</a></li>
+        <li><a href="https://t.me/zhaywv"><small>Telegram</small>@zhaywv</a></li>
+        <li><a href="https://github.com/exociofob"><small>GitHub</small>github.com/exociofob</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot"><span>© 2026 Rachuk Danil</span><a href="#top"><span data-i18n="footer.top"></span></a></div>
+</footer>
+
+<script src="i18n.js?v=13"></script>
+<script src="script.js?v=13"></script>
+</body>
+</html>
