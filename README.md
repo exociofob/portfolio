@@ -28,4 +28,4 @@
 ## Проєкти в портфоліо
 
 - **[TechStore](https://github.com/exociofob/tech-store)** — інтернет-магазин техніки. Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL. [Демо](https://tech-store-sage.vercel.app/)
-- **Vectra Logistics** — сайт логістичної компанії. HTML, CSS, JavaScript, Python, Django.
+- **[Vectra Logistics](https://github.com/exociofob/logist)** — сайт логістичної компанії. HTML, CSS, JavaScript, Python, Django. [Демо](https://logist-gamma.vercel.app/)
