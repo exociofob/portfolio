@@ -85,8 +85,8 @@ window.I18N = {
     en: "Electronics store: filtered catalog, cart, guest checkout, user accounts and an admin panel"
   },
   "work.logist.kind": {
-    uk: "Сайт логістичної компанії двома мовами: калькулятор вартості, кейси, автопарк і приймання заявок з адмінкою",
-    en: "Bilingual site for a logistics company: cost calculator, case studies, fleet page and lead handling with an admin panel"
+    uk: "Концепт сайту логістичної компанії двома мовами: калькулятор вартості, кейси, автопарк і приймання заявок з адмінкою",
+    en: "Concept of a bilingual logistics company site: cost calculator, case studies, fleet page and lead handling with an admin panel"
   },
 
   // ---------- Послуги та ціни ----------
