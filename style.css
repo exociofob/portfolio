@@ -83,7 +83,8 @@ h1 .l1,h1 .l3{display:block;font-size:clamp(34px,5vw,60px)}
 h1 .l2{display:block;font-size:clamp(46px,7vw,96px);font-weight:500;line-height:1.2;padding-bottom:.08em;margin:0;
   background:linear-gradient(100deg,var(--blush),var(--pink) 30%,var(--hot) 50%,var(--pink) 70%,var(--blush));-webkit-background-clip:text;background-clip:text;color:transparent}
 h1 em,h2 em{font-style:italic;font-weight:300;color:var(--blush)}
-.lead{display:grid;gap:14px;max-width:60ch;margin-top:30px;color:var(--mut);font-size:18px}
+.role{margin-top:10px;font:500 clamp(22px,3vw,34px)/1.3 var(--serif)}
+.lead{display:grid;gap:14px;max-width:60ch;margin-top:22px;color:var(--mut);font-size:18px}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 
 .arch-wrap{position:relative;justify-self:center;width:min(100%,360px);aspect-ratio:3/4}
@@ -187,6 +188,7 @@ footer{margin-top:104px;border-top:1px solid var(--line);color:var(--mut);font-s
 .hero-text>:nth-child(1){animation-delay:.15s}
 .hero-text>:nth-child(2){animation-delay:.3s}
 .hero-text>:nth-child(3){animation-delay:.45s}
+.hero-text>:nth-child(4){animation-delay:.6s}
 h1 .l2{background-size:200% auto;animation:shimmer 8s linear infinite}
 .arch-wrap{animation:rise 1s .35s var(--ease) both}
 .arch{animation:float 6s ease-in-out 1.4s infinite,glow 6s ease-in-out 1.4s infinite}

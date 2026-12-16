@@ -9,12 +9,12 @@ window.I18N = {
 
   // ---------- Заголовок вкладки і опис для пошуковиків ----------
   'meta.title': {
-    uk: "Rachuk Danil — розробник",
-    en: "Rachuk Danil — Developer"
+    uk: "Рачук Даніл — розробник сайтів і вебзастосунків",
+    en: "Rachuk Danil — website and web app developer"
   },
   'meta.description': {
-    uk: "Портфоліо розробника: проєкти, послуги, стек, контакти.",
-    en: "Developer portfolio: projects, services, stack, contacts."
+    uk: "Роблю сайти й вебзастосунки повністю: дизайн, клієнтська й серверна частина, публікація. Роботи, ціни й контакти.",
+    en: "I build websites and web apps from start to finish: design, frontend, backend and publishing. Work, pricing and contacts."
   },
 
   // ---------- Меню і шапка ----------
@@ -47,6 +47,10 @@ window.I18N = {
   "hero.name": {
     uk: "Рачук Даніл",
     en: "Rachuk Danil"
+  },
+  "hero.role": {
+    uk: "Розробник сайтів і вебзастосунків",
+    en: "Website and web app developer"
   },
 
   // ---------- Про мене ----------
